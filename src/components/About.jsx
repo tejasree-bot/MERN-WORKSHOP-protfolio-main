@@ -44,16 +44,15 @@ const About = ({ darkMode }) => {
               <div
                 className="absolute inset-0 rounded-2xl transform translate-x-4 translate-y-4 transition-transform duration-300 group-hover:translate-x-2 group-hover:translate-y-2"
                 style={{
-                  border: `2px solid ${
-                    darkMode ? COLORS.dark.primary : COLORS.light.primary
-                  }`,
+                  border: `2px solid ${darkMode ? COLORS.dark.primary : COLORS.light.primary
+                    }`,
                   zIndex: 0,
                 }}
               ></div>
               <div className="relative z-10 rounded-2xl overflow-hidden shadow-xl aspect-square bg-gray-200">
                 {/* Placeholder for profile image */}
                 <div className="w-full h-full flex items-center justify-center text-6xl bg-linear-to-br from-gray-300 to-gray-400">
-                  👋
+                  <img src="/profile.jpg" alt="profile.img" />
                 </div>
               </div>
             </motion.div>
